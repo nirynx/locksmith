@@ -1,0 +1,14 @@
+pub mod command_line;
+pub mod error_handling;
+pub mod explorer_integration;
+pub mod file_operations;
+pub mod forced_mode;
+pub mod logging;
+pub mod process_detection;
+pub mod process_management;
+pub mod recovery_manager;
+pub mod restart_manager;
+pub mod safety;
+pub mod settings;
+pub mod single_instance;
+pub mod unlock_engine;

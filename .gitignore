@@ -1,0 +1,4 @@
+/target/
+/installer/target/
+**/*.rs.bk
+*.pdb
