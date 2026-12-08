@@ -16,17 +16,3 @@ When Windows won't let you delete, rename, or move a file because another progra
 
 - **Admin & Protected Processes**: Running as a standard user won't let you inspect or terminate elevated processes or protected Windows services. Critical system processes (`csrss.exe`, `lsass.exe`, `System`, etc.) are always blocked from termination.
 - **Kernel / Driver Locks**: Locks held by kernel drivers or remote SMB sessions don't belong to a user-mode process, so LockSmith will report them as `Locked (Unknown Owner)`.
-
-## Building from source
-
-```powershell
-# Run tests
-cargo test
-
-# Build LockSmith
-cargo build --release
-
-# Build the standalone installer (embeds target\release\locksmith.exe)
-cd installer
-cargo build --release
-```
