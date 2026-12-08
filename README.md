@@ -2,7 +2,7 @@
 
 A lightweight, native Windows file unlocker written in Rust, inspired by IObit Unlocker.
 
-When Windows won't let you delete, rename, or move a file because another program is holding onto it, LockSmith shows you what's locking it and lets you close the lock cleanly—or force-close it if needed.
+When Windows won't let you delete, rename, or move a file because another program is holding onto it, LockSmith shows you what's locking it and lets you close the lock cleanly or force-close it if needed.
 
 ## What it does
 
